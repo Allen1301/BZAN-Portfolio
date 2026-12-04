@@ -1,4 +1,4 @@
-# BZAN 6351 Data Mining Portfoli
+# BZAN 6351 Data Mining Portfolio
 
 Five data mining projects completed in **R** for BZAN 6351 (C. T. Bauer College of Business, University of Houston). Each project covers the full workflow: defining a business problem, cleaning real-world data, building and evaluating models, and turning results into recommendations.
 
